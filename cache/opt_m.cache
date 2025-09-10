@@ -1,0 +1,27 @@
+==1191739== Cachegrind, a high-precision tracing profiler
+==1191739== Copyright (C) 2002-2017, and GNU GPL'd, by Nicholas Nethercote et al.
+==1191739== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==1191739== Command: ./tema3_opt_m ../input/input_valgrind
+==1191739== 
+--1191739-- warning: L3 cache found, using its data for the LL simulation.
+Run=./tema3_opt_m: N=400: Time=27.174728
+==1191739== 
+==1191739== I refs:        4,224,573,922
+==1191739== I1  misses:            1,703
+==1191739== LLi misses:            1,622
+==1191739== I1  miss rate:          0.00%
+==1191739== LLi miss rate:          0.00%
+==1191739== 
+==1191739== D refs:          941,246,939  (741,025,135 rd   + 200,221,804 wr)
+==1191739== D1  misses:       26,688,179  ( 26,571,171 rd   +     117,008 wr)
+==1191739== LLd misses:          142,986  (     62,178 rd   +      80,808 wr)
+==1191739== D1  miss rate:           2.8% (        3.6%     +         0.1%  )
+==1191739== LLd miss rate:           0.0% (        0.0%     +         0.0%  )
+==1191739== 
+==1191739== LL refs:          26,689,882  ( 26,572,874 rd   +     117,008 wr)
+==1191739== LL misses:           144,608  (     63,800 rd   +      80,808 wr)
+==1191739== LL miss rate:            0.0% (        0.0%     +         0.0%  )
+==1191739== 
+==1191739== Branches:        204,703,724  (204,382,865 cond +     320,859 ind)
+==1191739== Mispredicts:       3,952,038  (  3,951,812 cond +         226 ind)
+==1191739== Mispred rate:            1.9% (        1.9%     +         0.1%   )

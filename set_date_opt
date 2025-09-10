@@ -1,0 +1,17 @@
+Run=./tema3_opt_m: N=200: Time=0.047332
+Run=./tema3_opt_m: N=250: Time=0.089121
+Run=./tema3_opt_m: N=300: Time=0.155895
+Run=./tema3_opt_m: N=350: Time=0.242711
+Run=./tema3_opt_m: N=400: Time=0.363697
+Run=./tema3_opt_m: N=450: Time=0.522279
+Run=./tema3_opt_m: N=500: Time=0.718534
+Run=./tema3_opt_m: N=550: Time=0.958204
+Run=./tema3_opt_m: N=600: Time=1.251452
+Run=./tema3_opt_m: N=650: Time=1.541534
+Run=./tema3_opt_m: N=700: Time=1.927647
+Run=./tema3_opt_m: N=750: Time=2.395539
+Run=./tema3_opt_m: N=800: Time=2.845946
+Run=./tema3_opt_m: N=850: Time=3.420487
+Run=./tema3_opt_m: N=900: Time=4.104629
+Run=./tema3_opt_m: N=950: Time=4.772279
+Run=./tema3_opt_m: N=1000: Time=5.561515
