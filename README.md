@@ -104,8 +104,8 @@ loop order.
 
 ### 3. Cache Efficiency (D1 misses, LLd misses)
 
--   **neopt**: D1 miss rate 5.9%, LLd miss rate 0.0%\
--   **opt_m**: D1 miss rate 2.8%, LLd miss rate 0.0%\
+-   **neopt**: D1 miss rate 5.9%, LLd miss rate 0.0%
+-   **opt_m**: D1 miss rate 2.8%, LLd miss rate 0.0%
 -   **blas**: D1 miss rate 2.9%, LLd miss rate 0.0%
 
 Optimized versions improve cache usage by better memory access patterns
@@ -113,8 +113,8 @@ and `register` usage.
 
 ### 4. Branches and Predictions
 
--   **neopt**: 261,657,903 branches, 0.3% mispredict rate\
--   **opt_m**: 204,703,724 branches, 1.9% mispredict rate\
+-   **neopt**: 261,657,903 branches, 0.3% mispredict rate
+-   **opt_m**: 204,703,724 branches, 1.9% mispredict rate
 -   **blas**: 13,372,302 branches, 1.5% mispredict rate
 
 BLAS has far fewer branches, showing vectorized and optimized
@@ -151,9 +151,9 @@ slower, making it ideal for large matrix sizes.
 
 ### Comparative Analysis of All Versions
 
-The combined performance chart (`combined.png`) shows:\
-- **blas** is consistently the fastest,\
-- **opt_m** is a reasonable compromise between speed and complexity,\
+The combined performance chart (`combined.png`) shows:
+- **blas** is consistently the fastest,
+- **opt_m** is a reasonable compromise between speed and complexity,
 - **neopt** becomes impractical for large N.
 
 **Conclusion:** Optimizations are critical. BLAS is the most efficient
